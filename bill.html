@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill split site</title>
+    <link rel="stylesheet" href="bill.css">
+</head>
+<body>
+
+    <div class="bill-container">
+        <div class="inside-left">
+        <label for="amount">Bill</label>
+        <div class="amount-container">
+            <span>₹</span>
+           <input  id="prize" autofocus> 
+        </div>
+        <!-- <div class="tip-section"> -->
+            <p>Select Tip</p>
+        
+            <div class="box" >
+<button  class="good" id="box-1" disabled >5%</button>
+<button class="good"  id="box-2"  disabled>10%</button>
+<button class="good"  id="box-3" disabled>15%</button>
+<button class="good"  id="box-4" disabled>25%</button>
+<button class="good"  id="box-5" disabled>50%</button>
+<button class="good"  id="box-6" disabled>75%</button>
+            </div>
+        <div class="custom">
+            <input placeholder="Custom Tip"></input>
+        </div>
+        <p2>Number of people</p2>
+        <div class="people">
+        <input id="active" placeholder="No of people"></input>
+    </div>
+    <div class="bill">
+      <button class="btn" disabled>Generate bills </button>
+    </div>
+
+    </div>
+
+   <div class="calculate">
+
+  <div class="tip-amount">
+    <p>Tip amount:</p>
+  <div id="tips"></div>
+  </div>
+  <div class="tip-total">
+    <p>Total:</p>
+    <div id="total"> </div>
+  </div>
+  <div class="tip-person">
+    <p>Each Person Bill:</p>
+    <div id="person"> </div>
+  </div>
+<div class="reset">
+    <button id="reset" disabled >Reset</button>
+</div>
+
+   </div>
+
+
+</div>
+
+
+    <script src="bill.js">
+
+    </script>
+</body>
+</html>
